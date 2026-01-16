@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Browser Session Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h1>Browser Session Generator</h1>
+
+<form method="POST">
+    <label>Login URL</label><br>
+    <input type="text" name="login_url" required><br><br>
+
+    <label>Session Name</label><br>
+    <input type="text" name="session_name" required><br><br>
+
+    <button type="submit">Generate Session</button>
+</form>
+
+{% if message %}
+<p class="success">{{ message }}</p>
+{% endif %}
+
+<h2>Saved Sessions</h2>
+<ul>
+    {% for s in sessions %}
+        <li>{{ s }}</li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>

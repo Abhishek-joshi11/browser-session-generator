@@ -1,0 +1,22 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    padding: 40px;
+}
+
+input, button {
+    padding: 8px;
+    width: 300px;
+}
+
+button {
+    background: black;
+    color: white;
+    border: none;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+}
+

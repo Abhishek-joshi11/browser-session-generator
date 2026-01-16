@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env/
+
+# Playwright
+.playwright/
+
+# Sensitive generated data
+sessions/
+storage_state.json
+github_main.json
+
+# Logs
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
